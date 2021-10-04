@@ -1,6 +1,6 @@
 This is a supplement for teaching the Software Carpentry course, The Unix Shell, by Amy Stonelake.
 
-## Introducing the Shell
+## 1. Introducing the Shell
 
 1. What is "The Unix Shell"?
 
@@ -30,7 +30,7 @@ Unix is an operating system, just like MacOS or Windows. Unlike these operating 
 * iterate over files
 * run a shell script containing a pipeline
 
-## The Shell 
+## 2. The Shell 
 
 (content from [Software Carpentry, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
 
@@ -117,4 +117,4 @@ you should see something like
 Where "username" is your username. 
 
 
-# Navigating Files and Directories
+## 3. Navigating Files and Directories
