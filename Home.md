@@ -46,12 +46,24 @@ You type the "ls", not the "$". The dollar sign is just there to show you have a
 Desktop
 ```
 
-Now we will learn our second Unix command, "cd" or "change directories". We want to change directories to the "Desktop" directory.
+Now we will learn our second Unix command, "cd" or "change directories". We want to change directories to the "Desktop" directory. There is a space between "cd" and "Desktop". 
 
 ```
-cd Desktop
+$ cd Desktop
+```
+Our next command, "pwd" or "print working directory" will show us that we are now in the "Desktop" directory.
+
+```
+$ pwd
 ```
 
+you should see something like
+
+```
+/home/username/Desktop
+```
+
+Where "username" is your username. 
 
 
 # Navigating Files and Directories
