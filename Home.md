@@ -54,7 +54,9 @@ $ ls
 
 You type the "ls", not the "$". The dollar sign is just there to show you have a working command line where you can type commands. When you hit return/enter on your keyboard to issue this command, you are presented with a list of the contents of the directory. Here you should see "Desktop" in blue which tells you it is a directory. There are other ways to indicate a directory we will look at later. 
 
-This section is a little different from the Software Carpentry content, since the directories are set up slightly differently. 
+If you mis-type a command, you will get a "command not found" error. Unix commands must be typed exactly as shown at the command line. 
+
+**This section is a little different from the Software Carpentry content, since the directories are set up slightly differently.** 
 
 
 ```
@@ -96,8 +98,8 @@ $ ls
 You should see a list of files and directories like this:
 
 ```
-creatures molecules notes.txt pizza.cfg writing
-data north-pacific-gyre numbers.txt solar.pdf
+creatures   molecules   notes.txt   pizza.cfg   writing
+data   north-pacific-gyre   numbers.txt   solar.pdf
 ```
 
 Our next command, "pwd" or "print working directory" will show us that we are now in the "Desktop" directory.
