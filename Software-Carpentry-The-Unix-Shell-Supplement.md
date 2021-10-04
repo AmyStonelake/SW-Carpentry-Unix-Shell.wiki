@@ -147,6 +147,30 @@ username@ncias-d2811-v:~/Desktop/shell-lesson-data $
 
 where "username" is your username.
 
+Home directory variation
+Slashes
+Clearing your terminal with the "clear" command
+Getting help
+Unsupported command-line options
+Manual pages on the web
+
+Exercises: 
+Exploring more "ls" flags
+Listing in reverse chronological order
+
+Exploring other directories
+Other hidden files
+Two more shortcuts
+
+Exercises:
+Absolute vs. relative paths
+Relative path resolution
+ls Reading comprehension
+
+General syntax of a shell command
+
+Nelle's pipeline: Organizing files
+Sorting output
 
 **Key Points**
 
