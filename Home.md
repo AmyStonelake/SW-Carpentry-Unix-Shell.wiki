@@ -18,7 +18,7 @@ Many tools for biological data analysis are freely available and supported on Un
 
 Unix is an operating system, just like MacOS or Windows. Unlike these operating systems however, Unix does not use a Graphical User Interface (GUI) or "point-and-click" environment. (It is possible to use graphical interfaces on Unix systems but we won't cover that here). Unix can be used to automate repetitive tasks and is useful for working with big data. We will see how useful Unix is as we move through this course. Unix commands must be typed exactly as shown, including spaces and whether in upper or lower case. (Unix commands are in lower case). File and directory (folder) names can be upper or lower case. 
 
-5. The Shell (content from Software Carpentries)
+# The Shell (content from [Software Carpentries, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
 
 After logging in to the VM (virtual machine) we will use for the course, you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
 
@@ -29,7 +29,7 @@ $
 You will see username@ncias-d2811-v~ $ at the command line, where "username" is your username. This VM system has been set up where the username and command prompt are in yellow, directory names are in blue, and file names are in black.
 
 ```
-username@ncias-d2811-v:~ $ ls
+username@ncias-d2811-v:~ $ 
 ```
 
 # Navigating Files and Directories
