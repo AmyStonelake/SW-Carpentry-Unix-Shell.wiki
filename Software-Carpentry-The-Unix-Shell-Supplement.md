@@ -120,6 +120,7 @@ Where "username" is your username.
 ## 3. Navigating Files and Directories
 
 (from Software Carpentry, The Unix Shell, Navigating Files and Directories)
+
 **Questions**
 * How can I move around on my computer?
 * How can I see what files and directories I have?
