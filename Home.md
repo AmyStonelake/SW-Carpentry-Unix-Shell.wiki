@@ -34,4 +34,24 @@ You will see username@ncias-d2811-v~ $ at the command line, where "username" is 
 username@ncias-d2811-v:~ $ 
 ```
 
+Now we will type our first Unix command, "ls" which means "list" and will show you the contents of the directory (folder) you are in.
+
+```
+$ ls
+```
+
+You type the "ls", not the "$". The dollar sign is just there to show you have a working command line where you can type commands. When you hit return/enter on your keyboard to issue this command, you are presented with a list of the contents of the directory. Here you should see "Desktop" in blue which tells you it is a directory. There are other ways to indicate a directory we will look at later. 
+
+```
+Desktop
+```
+
+Now we will learn our second Unix command, "cd" or "change directories". We want to change directories to the "Desktop" directory.
+
+```
+cd Desktop
+```
+
+
+
 # Navigating Files and Directories
