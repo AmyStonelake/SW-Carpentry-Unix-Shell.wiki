@@ -10,15 +10,16 @@ A Unix shell is a program used for typing commands. The "Bash" (Bourne Again she
 
 The terms "Unix" and "Linux" are sometimes used interchangeably. They are similar, but not exactly the same thing. Both are operating systems, but Unix was developed first (in the late 1960's at AT&T Bell Labs). The Linux operating system came about in the 1990's as a "clone" of the Unix system. To understand more about the similarities and differences of Unix and Linux please see "[What's the Difference Between Unix and Linux?](https://www.guru99.com/difference-unix-vs-linux.html)".
 
-2. Why should we spend time learning the Unix Shell?
+3. Why should we spend time learning the Unix Shell?
 
 Many tools for biological data analysis are freely available and supported on Unix systems. You may have heard of these tools relevant to Next-Generation Sequencing (NGS) - bowtie, bwa, cellranger, cufflinks, cut adapt, fastq_screen, GATK, IGV. For a complete list of Unix tools available to you within the NIH High Performance Cluster Biowulf, see "[https://hpc.nih.gov/apps/#hts](https://hpc.nih.gov/apps/#hts)".
 
-3. A few more facts about the Unix shell...
+4. A few more facts about the Unix shell...
 
 Unix is an operating system, just like MacOS or Windows. Unlike these operating systems however, Unix does not use a Graphical User Interface (GUI) or "point-and-click" environment. (It is possible to use graphical interfaces on Unix systems but we won't cover that here). Unix can be used to automate repetitive tasks and is useful for working with big data. We will see how useful Unix is as we move through this course. Unix commands must be typed exactly as shown, including spaces and whether in upper or lower case. (Unix commands are in lower case). File and directory (folder) names can be upper or lower case. 
 
-The Shell (content from Software Carpentries)
+5. The Shell (content from Software Carpentries)
+
 After logging in to the VM (virtual machine) we will use for the course, you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
 
 ```
@@ -28,7 +29,7 @@ $
 You will see username@ncias-d2811-v~ $ at the command line, where "username" is your username. This VM system has been set up where the username and command prompt are in yellow, directory names are in blue, and file names are in black.
 
 ```
-stonelakeak@ncias-d2811-v:~ $ ls
+username@ncias-d2811-v:~ $ ls
 ```
 
 # Navigating Files and Directories
