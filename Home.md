@@ -30,7 +30,7 @@ Unix is an operating system, just like MacOS or Windows. Unlike these operating 
 * iterate over files
 * run a shell script containing a pipeline
 
-## 2. The Shell 
+## 2. The Shell (Commands)
 
 (content from [Software Carpentry, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
 
