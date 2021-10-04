@@ -20,9 +20,19 @@ Many tools for biological data analysis are freely available and supported on Un
 
 Unix is an operating system, just like MacOS or Windows. Unlike these operating systems however, Unix does not use a Graphical User Interface (GUI) or "point-and-click" environment. (It is possible to use graphical interfaces on Unix systems but we won't cover that here). Unix can be used to automate repetitive tasks and is useful for working with big data. We will see how useful Unix is as we move through this course. Unix commands must be typed exactly as shown, including spaces and whether in upper or lower case. (Unix commands are in lower case). File and directory (folder) names can be upper or lower case. 
 
+5. Regarding "Nelle's Pipeline: A Typical Problem", we will learn the following in this course:
+
+* navigate to a file/directory
+* create a file/directory
+* check the length of a file
+* chain commands together
+* retrieve a set of files
+* iterate over files
+* run a shell script containing a pipeline
+
 ## The Shell 
 
-(content from [Software Carpentries, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
+(content from [Software Carpentry, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
 
 After logging in to the VM (virtual machine) we will use for the course, you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
 
@@ -56,6 +66,40 @@ Now we will learn our second Unix command, "cd" or "change directories". We want
 ```
 $ cd Desktop
 ```
+
+Now type in "ls" again.
+
+```
+$ ls
+```
+
+And see this.
+
+```
+shell-lesson-data
+```
+
+This is a directory containing the course content. Notice it is blue because it is a directory. Now all Unix systems are set up with these colors, but use of a color scheme is common. 
+
+We will again use the "cd" command to go to the "shell-lesson-data" directory.
+
+```
+$ cd shell-lesson-data
+```
+
+and now use "ls" again to see what is in this directory.
+
+```
+$ ls
+```
+
+You should see a list of files and directories like this:
+
+```
+creatures molecules notes.txt pizza.cfg writing
+data north-pacific-gyre numbers.txt solar.pdf
+```
+
 Our next command, "pwd" or "print working directory" will show us that we are now in the "Desktop" directory.
 
 ```
