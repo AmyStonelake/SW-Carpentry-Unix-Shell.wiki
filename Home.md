@@ -4,7 +4,9 @@ This is a supplement for teaching the Software Carpentry course, The Unix Shell,
 
 1. What is "The Unix Shell"?
 
-A Unix shell is a program used for typing commands. The "Bash" (Bourne Again shell) shell is the most common Unix shell, and the one we will use in this course. Other Unix shells are C shell and Bourne shell. We won't go into details here on Unix shells, you can read more at "[Unix - What is Shells?](https://www.tutorialspoint.com/unix/unix-shell.htm)". **The command prompt "$" is issued by the shell - when you see it you can type a command. **
+A Unix shell is a program used for typing commands. The "Bash" (Bourne Again shell) shell is the most common Unix shell, and the one we will use in this course. Other Unix shells are C shell and Bourne shell. We won't go into details here on Unix shells, you can read more at "[Unix - What is Shells?](https://www.tutorialspoint.com/unix/unix-shell.htm)". 
+
+**The command prompt "$" is issued by the shell - when you see it you can type a command.**
 
 2. What is the difference between Unix and Linux ?
 
@@ -41,6 +43,9 @@ $ ls
 ```
 
 You type the "ls", not the "$". The dollar sign is just there to show you have a working command line where you can type commands. When you hit return/enter on your keyboard to issue this command, you are presented with a list of the contents of the directory. Here you should see "Desktop" in blue which tells you it is a directory. There are other ways to indicate a directory we will look at later. 
+
+This section is a little different from the Software Carpentry content, since the directories are set up slightly differently. 
+
 
 ```
 Desktop
