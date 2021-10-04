@@ -1,4 +1,4 @@
-This is a supplement for teaching the Software Carpentry course, The Unix Shell, by Amy Stonelake.
+This is a supplement for teaching the Software Carpentry course, The Unix Shell.
 
 ## 1. Introducing the Shell
 
