@@ -20,6 +20,10 @@ Many tools for biological data analysis are freely available and supported on Un
 
 Unix is an operating system, just like MacOS or Windows. Unlike these operating systems however, Unix does not use a Graphical User Interface (GUI) or "point-and-click" environment. (It is possible to use graphical interfaces on Unix systems but we won't cover that here). Unix can be used to automate repetitive tasks and is useful for working with big data. We will see how useful Unix is as we move through this course. Unix commands must be typed exactly as shown, including spaces and whether in upper or lower case. (Unix commands are in lower case). File and directory (folder) names can be upper or lower case. 
 
+NOTE: Do not use spaces in file names in Unix. This causes problems. Learn to use slashes or underbars to indicate spaces, like this:
+
+my_file_name.txt OR my-file-name.txt NOT my file name.txt
+
 5. Regarding "Nelle's Pipeline: A Typical Problem", we will learn the following in this course:
 
 * navigate to a file/directory
@@ -158,13 +162,13 @@ where "username" is your username.
 
 _Home directory variation_
 
+_Slashes_
+
 Your home directory may look different whether you are on a Linux machine, a Mac, or Windows PC. In this class we will be using a Virtual Machine (Unix). A leading forward slash "/" indicates the root directory, from which all other directories are found. When the forward slash character "/" is found within a path, it is a separator. 
 
 ```
 /Users/username/data/class_data/file.txt
 ```
-
-Slashes
 
 Clearing your terminal with the "clear" command. I will use this during class to keep my screen from getting too cluttered. You do not have to type "clear" when I do, but you can. 
 
@@ -202,6 +206,14 @@ Exercises:
 * Listing in reverse chronological order. Try (ls -t), (ls -r), and then combine them as (ls -tr)
 
 Exploring other directories
+
+```
+ls -F Desktop
+```
+
+```
+ls -F Desktop/shell-lesson-data
+```
 
 Other hidden files
 
