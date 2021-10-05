@@ -135,9 +135,9 @@ Where "username" is your username.
 (from Software Carpentry, The Unix Shell, Navigating Files and Directories)
 
 **Questions**
-* How can I move around on my computer?
-* How can I see what files and directories I have?
-* How can I specify the location of a file or directory on my computer?
+* How can I move around on my computer? (cd) 
+* How can I see what files and directories I have? (ls)
+* How can I specify the location of a file or directory on my computer? (pwd)
 
 **Objectives**
 * Explain the similarities and differences between a file and a directory.
@@ -202,6 +202,9 @@ ls -F Desktop/shell-lesson-data
 ```
 
 Other hidden files
+```
+ls -a
+```
 
 Two more shortcuts
 
