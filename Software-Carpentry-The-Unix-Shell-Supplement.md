@@ -34,17 +34,19 @@ Unix is an operating system, just like MacOS or Windows. Unlike these operating 
 
 (content from [Software Carpentry, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
 
-Logging into the VM. You must be on VPN to connect to the VM.
+Logging into the VM (Virtual Machine). You must be on VPN (Virtual Private Network) to connect to the VM.
 
-Terminal Window (Mac) or PowerShell/PuTTY for (PC).
+Use the terminal program for (Mac) or PowerShell/PuTTY for (PC).
 
 ```
 ssh username@ncias-d2811-v.nci.nih.gov
 ```
 
+where "username" is your NIH username.
+
 **Type in your NIH password. Remember your cursor will not move as you type your password, this is a security feature but can be confusing the first time you log in.**
 
-After logging in to the VM (virtual machine) we will use for the course, you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
+After logging in to the VM (virtual machine), you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
 
 You will see username@ncias-d2811-v~ $ at the command line, where "username" is your username. This VM system has been set up where the username and command prompt are in yellow, directory names are in blue, and file names are in black.
 
