@@ -146,20 +146,6 @@ Where "username" is your username.
 * Use options and arguments to change the behavior of a shell command.
 * Demonstrate the use of tab completion and explain its advantages.
 
-Our next command, is "pwd" for "print working directory". 
-
-```
-$ pwd
-```
-
-You will see something like this.
-
-```
-username@ncias-d2811-v:~/Desktop/shell-lesson-data $
-```
-
-where "username" is your username.
-
 _Home directory variation_
 
 _Slashes_
