@@ -34,6 +34,16 @@ Unix is an operating system, just like MacOS or Windows. Unlike these operating 
 
 (content from [Software Carpentry, The Unix Shell, Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html))
 
+Logging into the VM. You must be on VPN to connect to the VM.
+
+Terminal Window (Mac) or PowerShell/PuTTY for (PC).
+
+```
+ssh username@ncias-d2811-v.nci.nih.gov
+```
+
+**Type in your NIH password. Remember your cursor will not move as you type your password, this is a security feature but can be confusing the first time you log in. **
+
 After logging in to the VM (virtual machine) we will use for the course, you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
 
 ```
@@ -102,7 +112,7 @@ creatures   molecules   notes.txt   pizza.cfg   writing
 data   north-pacific-gyre   numbers.txt   solar.pdf
 ```
 
-Our next command, "pwd" or "print working directory" will show us that we are now in the "Desktop" directory.
+Our next command, "pwd" or "print working directory" will show us that we are now in the "shell-lesson-data" directory within the "Desktop" directory within your "home" directory.
 
 ```
 $ pwd
@@ -111,7 +121,7 @@ $ pwd
 you should see something like
 
 ```
-/home/username/Desktop
+/home/username/Desktop/shell-lesson-data
 ```
 
 Where "username" is your username. 
@@ -147,21 +157,50 @@ username@ncias-d2811-v:~/Desktop/shell-lesson-data $
 
 where "username" is your username.
 
-Home directory variation
+_Home directory variation_
+
+Your home directory may look different whether you are on a Linux machine, a Mac, or Windows PC. In this class we will be using a Virtual Machine (Unix). A leading forward slash "/" indicates the root directory, from which all other directories are found. When the forward slash character "/" is found within a path, it is a separator. 
+
+```
+/Users/username/data/class_data/file.txt
+```
 
 Slashes
 
-Clearing your terminal with the "clear" command
+Clearing your terminal with the "clear" command. I will use this during class to keep my screen from getting too cluttered. You do not have to type "clear" when I do, but you can. 
 
-Getting help
+```
+$ clear
+```
+
+_Getting help_
+
+```
+$ ls --help
+```
+
+or use the "man" pages.
+
+```
+$ man ls
+```
+
+You can also find man pages and other help on the internet. Sometimes putting your error message in a search bar and searching can lead you to a solution. 
 
 Unsupported command-line options
 
-Manual pages on the web
+If you type commands or flags that are not supported, you will get an error message.
+```
+$ ls -j
+```
+is not a valid command
+
+
+
 
 Exercises: 
-* Exploring more "ls" flags
-* Listing in reverse chronological order
+* Exploring more "ls" flags (ls -l) combined with (ls -h). What does this do?
+* Listing in reverse chronological order. Try (ls -t), (ls -r), and then combine them as (ls -tr)
 
 Exploring other directories
 
