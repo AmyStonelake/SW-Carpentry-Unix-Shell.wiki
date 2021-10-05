@@ -42,13 +42,9 @@ Terminal Window (Mac) or PowerShell/PuTTY for (PC).
 ssh username@ncias-d2811-v.nci.nih.gov
 ```
 
-**Type in your NIH password. Remember your cursor will not move as you type your password, this is a security feature but can be confusing the first time you log in. **
+**Type in your NIH password. Remember your cursor will not move as you type your password, this is a security feature but can be confusing the first time you log in.**
 
 After logging in to the VM (virtual machine) we will use for the course, you will be presented with a command prompt where you can type commands. The command prompt for the Bash shell is the dollar sign ($).
-
-```
-$
-``` 
 
 You will see username@ncias-d2811-v~ $ at the command line, where "username" is your username. This VM system has been set up where the username and command prompt are in yellow, directory names are in blue, and file names are in black.
 
