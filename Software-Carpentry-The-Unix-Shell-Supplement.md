@@ -53,6 +53,7 @@ You will see username@ncias-d2811-v~ $ at the command line, where "username" is 
 ```
 username@ncias-d2811-v:~ $ 
 ```
+**Your first three Unix commands, ls (list), cd (change directory) and pwd (print working directory).**
 
 Now we will type our first Unix command, "ls" which means "list" and will show you the contents of the directory (folder) you are in.
 
