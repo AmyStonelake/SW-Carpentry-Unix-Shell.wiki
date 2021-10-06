@@ -235,7 +235,7 @@ Sorting output
 * .. means ‘the directory above the current one’; . on its own means ‘the current directory’.
 
 
-## Pipes and Filters
+## 4. Pipes and Filters
 
 **Questions**
 * How can I combine existing commands to do new things?
@@ -315,4 +315,12 @@ Here is the output.
 ```
 
 also showing 107 lines total in all of the ".pdb" files. 
+
+What happens if you run the "wc" command without specifying a file name?
+
+```
+$ wc -l
+```
+
+The system is waiting for data and "hangs" without giving you the command line back. How to fix this? Hit "CONTROL + C". This is a useful bit of information on what to do if your unix command "hangs" and does not give you the command line back.
 
