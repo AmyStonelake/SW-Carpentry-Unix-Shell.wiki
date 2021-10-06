@@ -233,3 +233,86 @@ Sorting output
 * An absolute path specifies a location from the root of the file system.
 * Directory names in a path are separated with / on Unix, but \ on Windows.
 * .. means ‘the directory above the current one’; . on its own means ‘the current directory’.
+
+
+## Pipes and Filters
+
+**Questions**
+* How can I combine existing commands to do new things?
+
+**Objectives**
+* Redirect a command’s output to a file.
+* Process a file instead of keyboard input using redirection.
+* Construct command pipelines with two or more stages.
+* Explain what usually happens if a program or pipeline isn’t given any input to process.
+* Explain Unix’s ‘small pieces, loosely joined’ philosophy.
+
+
+Let's learn how to combine programs to complete tasks.
+
+Starting from /home/username/Desktop/shell-lesson-data
+
+```
+$ ls molecules
+```
+
+Here's the output. These files are in Protein Data Bank format with extension ".pdb". 
+
+```
+cubane.pdb  ethane.pdb  methane.pdb
+octane.pdb  pentante.pdb propane.pdb
+```
+
+Let's go to the molecules directory and run the "wc" or "word count" command. This command counts the number of lines, words and characters in a file.
+
+```
+$ cd molecules
+$ wc cubane.pdb
+```
+
+Output is:
+
+```
+20  156  1158  cubane.pdb
+```
+
+What if we run the command using a wildcard "*" (which matches zero or more characters) we can get a list of all ".pdb" files in the directory. 
+
+```
+$ wc *.pdb
+```
+
+Output
+
+```
+  20  156  1158  cubane.pdb
+  12  84   622   ethane.pdb
+   9  57   422   methane.pdb
+  30  246  1828  octane.pdb
+  21  165  1226  pentane.pdb
+  15  111  825   propane.pdb
+ 107  819  6081  total
+```
+
+In addition to counting all lines, words and characters in each file, "wc" command also shows the total lines, words and characters in all of the ".pdb" files.
+
+If you just want to see the line count for each file, you can run the "wc" command with the "-l" option.
+
+```
+$ wc -l *.pdb
+```
+
+Here is the output.
+
+```
+  20  cubane.pdb
+  12  ethane.pdb
+   9  methane.pdb
+  30  octane.pdb
+  21  pentane.pdb
+  15  propane.pdb
+ 107  total
+```
+
+also showing 107 lines total in all of the ".pdb" files. 
+
