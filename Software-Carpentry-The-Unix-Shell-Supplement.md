@@ -324,3 +324,25 @@ $ wc -l
 
 The system is waiting for data and "hangs" without giving you the command line back. How to fix this? Hit "CONTROL + C". This is a useful bit of information on what to do if your unix command "hangs" and does not give you the command line back.
 
+### Capturing output from commands
+
+### Filtering output
+
+### Passing output to another command
+
+### Combining multiple commands
+
+### Tools designed to work together
+
+### Nelle's Pipeline: Checking Files
+
+**Key Points**
+* wc counts lines, words, and characters in its inputs.
+* cat displays the contents of its inputs.
+* sort sorts its inputs.
+* head displays the first 10 lines of its input.
+* tail displays the last 10 lines of its input.
+* command > [file] redirects a command’s output to a file (overwriting any existing content).
+* command >> [file] appends a command’s output to a file.
+* [first] | [second] is a pipeline: the output of the first command is used as the input to the second.
+* The best way to use the shell is to use pipes to combine simple single-purpose programs (filters).
