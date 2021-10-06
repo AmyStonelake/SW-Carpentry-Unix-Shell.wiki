@@ -1,4 +1,4 @@
-This is a supplement for teaching the Software Carpentry course, The Unix Shell.
+This is a supplement for teaching the Software Carpentry course, The Unix Shell and contains content directly from [https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html).
 
 ## 1. Introducing the Shell
 
