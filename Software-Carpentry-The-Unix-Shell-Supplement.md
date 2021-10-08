@@ -513,10 +513,39 @@ $ echo hello >> testfile02.txt
 
 What happens? When using the ">" command, the new results will over-write the old results. To capture all results, use the append ">>" command instead.
 
-**Exercise** Appending data
+**Exercise** Appending data. Take a look at the /shell-lesson-data/data/animals.txt file.
 
-You know the head command
+```
+$ head -n 3 animals.txt > animals-subset.txt
+$ tail -n 2 animals.txt >> animals-subset.txt
+```
 
+What will the output file "animals-subset.txt" contain?
+
+1. The first three lines of animals.txt
+2. The last two lines of animals.txt
+3. The first three lines and the last two lines of animals.txt
+4. The second and third lines of animals.txt
+
+### Passing output to another command.
+
+The hardest thing about using the "pipe" symbol "|" is finding it on your keyboard. It is on the right-hand side with the "\" symbol. Find it now. The "pipe" takes the output of the first command and uses it as input to the second command.
+
+```
+$ sort -n lengths.txt | head -n 1
+```
+
+What will be the output of this command? Remember the contents of "lengths.txt".
+
+```
+  20  cubane.pdb
+  12  ethane.pdb
+   9  methane.pdb
+  30  octane.pdb
+  21  pentane.pdb
+  15  propane.pdb
+ 107  total
+```
 
 
 
