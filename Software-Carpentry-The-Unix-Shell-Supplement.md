@@ -20,7 +20,7 @@ Many tools for biological data analysis are freely available and supported on Un
 
 Unix is an operating system, just like MacOS or Windows. Unlike these operating systems however, Unix does not use a Graphical User Interface (GUI) or "point-and-click" environment. (It is possible to use graphical interfaces on Unix systems but we won't cover that here). Unix can be used to automate repetitive tasks and is useful for working with big data. We will see how useful Unix is as we move through this course. Unix commands must be typed exactly as shown, including spaces and whether in upper or lower case. (Unix commands are in lower case). File and directory (folder) names can be upper or lower case. 
 
-NOTE: Do not use spaces in file names in Unix. This causes problems. Learn to use slashes or underbars to indicate spaces, like this:
+NOTE: Do not use spaces in file names in Unix. This causes problems. Learn to use hyphens or underbars to indicate spaces, like this:
 
 my_file_name.txt OR my-file-name.txt NOT my file name.txt
 
