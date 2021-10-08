@@ -471,8 +471,6 @@ __What effect does "-n" have on the "sort" command?__
 
 **Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order, smallest to largest. 
 
-### Passing output to another command
-
 At some point everyone makes this mistake.
 
 ```
@@ -527,7 +525,7 @@ What will the output file "animals-subset.txt" contain?
 3. The first three lines and the last two lines of animals.txt
 4. The second and third lines of animals.txt
 
-### Passing output to another command.
+### Passing output to another command
 
 The hardest thing about using the "pipe" symbol "|" is finding it on your keyboard. It is on the right-hand side with the "\" symbol. Find it now. The "pipe" takes the output of the first command and uses it as input to the second command.
 
