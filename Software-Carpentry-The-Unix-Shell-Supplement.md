@@ -252,7 +252,22 @@ Sorting output
 
 Please join me in typing these commands as we move through the content.
 
-Starting from /home/username/Desktop/shell-lesson-data
+Starting from /home/username/Desktop/shell-lesson-data. Since we are in our home directory when we log in, we can get there by:
+
+```
+$ cd Desktop/shell-lesson-data
+```
+
+Let's see what's here.
+
+```
+$ ls
+```
+
+See something like this:
+
+```
+Now let's look at the contents of one of the directories within "shell-lesson-data".
 
 ```
 $ ls molecules
