@@ -248,7 +248,9 @@ Sorting output
 * Explain Unix’s ‘small pieces, loosely joined’ philosophy.
 
 
-Let's learn how to combine programs to complete tasks.
+**Let's learn how to combine programs to complete tasks.** 
+
+Please join me in typing these commands as we move through the content.
 
 Starting from /home/username/Desktop/shell-lesson-data
 
@@ -256,15 +258,18 @@ Starting from /home/username/Desktop/shell-lesson-data
 $ ls molecules
 ```
 
-Here's the output. These files are in Protein Data Bank format with extension ".pdb". 
+This command lists the contents of the directory "molecules". Here's the output. These files are in Protein Data Bank format with extension ".pdb". 
 
 ```
 cubane.pdb  ethane.pdb  methane.pdb
 octane.pdb  pentante.pdb propane.pdb
 ```
 
-Let's go to the molecules directory and run the "wc" or "word count" command. This command counts the number of lines, words and characters in a file.
+**Next up, the word count "wc" command.**
 
+Let's go to the molecules directory and run the "wc" or "word count" command. This command counts the number of lines, words and characters in a file. This can be very helpful for checking the expected and actual outputs of a command. 
+
+Let's go to the "molecules" directory and try using the word count command "wc".
 ```
 $ cd molecules
 $ wc cubane.pdb
@@ -276,11 +281,14 @@ Output is:
 20  156  1158  cubane.pdb
 ```
 
-What if we run the command using a wildcard "*" (which matches zero or more characters) we can get a list of all ".pdb" files in the directory. 
+So there are 20 lines, 156 words, and 1158 characters in the "cubane.pdb". 
+
+What if we run the "wc" command using a wildcard "*" (which matches zero or more characters)? 
 
 ```
 $ wc *.pdb
 ```
+This gives us the lines, words and characters of every file ending in ".pdb" in the directory.
 
 Output
 
@@ -322,9 +330,87 @@ What happens if you run the "wc" command without specifying a file name?
 $ wc -l
 ```
 
-The system is waiting for data and "hangs" without giving you the command line back. How to fix this? Hit "CONTROL + C". This is a useful bit of information on what to do if your unix command "hangs" and does not give you the command line back.
+The system is waiting for data and "hangs" without giving you the command line back. How to fix this? 
+**Hit "CONTROL + C". This is a useful bit of information on what to do if your unix command "hangs" and does not give you the command line back.**
 
 ### Capturing output from commands
+
+Instead of printing to the screen, we'd like to capture the output of the "wc" command in a file. How can we do that? By using the ">" symbol.
+
+```
+$ wc -l *.pdb > lengths.txt
+```
+
+To see the contents of the "lengths.txt" file we just created, there are several commands you can use.
+
+The "cat" or concatenate command is used to print the contents of one file after another. It will also work to show us the contents of one file.
+
+```
+$ cat lengths.txt
+```
+
+A more versatile command, especially for looking at very large files, is "less", which opens a file for reading and allows us to scroll through it a pageful at a time. Pressing the spacebar moves you forward one page, and pressing "b" moves you back a page.
+
+**Remember! To get out of the "less" command and get back to your command line you need to press "q"!**
+
+Let's try a few more commands...
+
+The "sort" command can sort numerically or alphanumerically. What's the difference?
+
+Let's look at our "lengths.txt" file.
+
+```
+$ less lengths.txt
+```
+
+File looks like this.
+
+```
+10
+2
+19
+22
+6
+```
+
+Now if we sort the results...
+
+```
+10
+19
+2
+22
+6
+```
+
+Why doesn't this appear to be sorted properly?
+
+Let's try this:
+
+```
+$ sort -n lengths.txt
+```
+
+Output is:
+
+```
+2
+6
+10
+19
+22
+```
+
+What effect does "-n" have on the "sort" command?
+
+**Alphanumeric:** consists of letters and numerals. 
+
+**Lexical sort** sorts on the first digit, not the entire value.
+
+**Numeric:** numerals only.
+
+**Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order. 
+
 
 ### Filtering output
 
