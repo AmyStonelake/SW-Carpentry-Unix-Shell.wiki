@@ -440,6 +440,51 @@ __What effect does "-n" have on the "sort" command?__
 
 ### Passing output to another command
 
+At some point everyone makes this mistake.
+
+```
+$ sort -n lengths.txt > lengths.txt
+```
+
+What is this command doing? It is overwriting the original content of "lengths.txt" with the output from the "sort -n" command. Why don't you want to do this?
+
+Instead let's learn how to "append" results to a file.
+
+**Exercise** What does ">>" mean?
+
+"Echo" is a unix command tool that displays lines of text passed as arguments on the command line. It works like this.
+
+```
+$ echo The echo command prints text
+```
+
+Output
+
+``` 
+The echo command prints text
+```
+
+Ok, so what happens when we use the "append" command? Let's type each command twice.
+
+```
+$ echo hello > testfile01.txt
+$ echo hello > teskfile01.txt
+```
+
+and 
+
+```
+$ echo hello >> testfile02.txt
+$ echo hello >> testfile02.txt
+```
+
+What happens? When using the ">" command, the new results will over-write the old results. To capture all results, use the append ">>" command instead.
+
+
+
+
+
+
 ### Combining multiple commands
 
 ### Tools designed to work together
