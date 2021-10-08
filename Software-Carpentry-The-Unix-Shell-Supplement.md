@@ -353,6 +353,8 @@ A more versatile command, especially for looking at very large files, is "less",
 
 **Remember! To get out of the "less" command and get back to your command line you need to press "q"!**
 
+### Filtering output
+
 Let's try a few more commands...
 
 The "sort" command can sort numerically or alphanumerically. What's the difference?
@@ -376,6 +378,12 @@ File looks like this.
 Now if we sort the results...
 
 ```
+$ sort lengths.txt
+```
+
+Why doesn't this appear to be sorted properly?
+
+```
 10
 19
 2
@@ -383,9 +391,7 @@ Now if we sort the results...
 6
 ```
 
-Why doesn't this appear to be sorted properly?
-
-Let's try this:
+**Exercise: What does "sort -n" do?**
 
 ```
 $ sort -n lengths.txt
@@ -401,18 +407,17 @@ Output is:
 22
 ```
 
-What effect does "-n" have on the "sort" command?
+This output looks more like what we were expecting.
+
+__What effect does "-n" have on the "sort" command?__
 
 **Alphanumeric:** consists of letters and numerals. 
 
-**Lexical sort** sorts on the first digit, not the entire value.
-
 **Numeric:** numerals only.
 
-**Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order. 
+**Lexical sort** sorts on the first digit, then the second digit (not the numerical value).
 
-
-### Filtering output
+**Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order, smallest to largest. 
 
 ### Passing output to another command
 
