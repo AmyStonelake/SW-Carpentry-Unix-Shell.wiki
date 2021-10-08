@@ -368,7 +368,7 @@ The "cat" or concatenate command is used to print the contents of one file after
 $ cat lengths.txt
 ```
 
-__Programmers think they're funny.___  ___^ ^___
+__Programmers think they're funny.___  _^ ^_
 
 Meet cat, head and tail. You've already met "cat", which can be used to look at the contents of a file.
 With the "head" command, you can look at the first 10 lines of a file (by default) or however many lines you'd like to with the "-n" option.
