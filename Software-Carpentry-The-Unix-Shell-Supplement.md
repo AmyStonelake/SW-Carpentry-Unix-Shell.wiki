@@ -368,6 +368,33 @@ The "cat" or concatenate command is used to print the contents of one file after
 $ cat lengths.txt
 ```
 
+__Programmers think they're funny.___  ___^ ^___
+
+Meet cat, head and tail. You've already met "cat", which can be used to look at the contents of a file.
+With the "head" command, you can look at the first 10 lines of a file (by default) or however many lines you'd like to with the "-n" option.
+
+```
+$ head notes.txt
+```
+
+or 
+
+``` 
+$ head  -n 5 notes.txt
+```
+
+and let's try tail.
+
+```
+$ tail notes.txt
+```
+
+and
+
+```
+$ tail -n 5 notes.txt
+```
+
 A more versatile command, especially for looking at very large files, is "less", which opens a file for reading and allows us to scroll through it a pageful at a time. Pressing the spacebar moves you forward one page, and pressing "b" moves you back a page.
 
 **Remember! To get out of the "less" command and get back to your command line you need to press "q"!**
@@ -480,7 +507,9 @@ $ echo hello >> testfile02.txt
 
 What happens? When using the ">" command, the new results will over-write the old results. To capture all results, use the append ">>" command instead.
 
+**Exercise** Appending data
 
+You know the head command
 
 
 
