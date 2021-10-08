@@ -267,6 +267,10 @@ $ ls
 See something like this:
 
 ```
+creatures   molecules   notes.txt   pizza.cfg   writing
+data   north-pacific-gyre   numbers.txt   solar.pdf
+```
+
 Now let's look at the contents of one of the directories within "shell-lesson-data".
 
 ```
