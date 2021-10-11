@@ -540,7 +540,7 @@ What will the output file "animals-subset.txt" contain?
 
 ### Passing output to another command
 
-The hardest thing about using the "pipe" symbol "|" is finding it on your keyboard. It is on the right-hand side with the "\" symbol. Find it now. The "pipe" takes the output of the first command and uses it as input to the second command.
+The hardest thing about using the "pipe" symbol "|" is finding it on your keyboard. It is on the right-hand side with the '\' symbol. Find it now. The "pipe" takes the output of the first command and uses it as input to the second command.
 
 ```
 $ sort -n lengths.txt | head -n 1
