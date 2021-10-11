@@ -283,7 +283,7 @@ This command lists the contents of the directory "molecules". Here's the output.
 
 ```
 cubane.pdb  ethane.pdb  methane.pdb
-octane.pdb  pentante.pdb propane.pdb
+octane.pdb  pentane.pdb propane.pdb
 ```
 
 **Next up, the word count "wc" command.**
