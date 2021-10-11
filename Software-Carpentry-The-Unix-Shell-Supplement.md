@@ -494,7 +494,7 @@ Instead let's learn how to "append" results to a file.
 
 **Exercise** What does ">>" mean?
 
-"Echo" is a unix command tool that displays lines of text passed as arguments on the command line. It works like this.
+"echo" is a unix command tool that displays lines of text passed as arguments on the command line. It works like this.
 
 ```
 $ echo The echo command prints text
@@ -664,9 +664,45 @@ cut - cut our selected protions of each line of a file
 ```
 **Exercise: Which Pipe?**
 
+The "uniq" command is used to edit our repeat lines in a file. With the "-c" option, it also gives a count of the number of times a line occurs. 
+
+Usage:
+```
+$ uniq -c animals.txt
+```
+
+and see
+
+```
+   1 2012-11-05,deer
+   1 2012-11-05,rabbit
+   1 2012-11-05,raccoon
+   1 2012-11-06,rabbit
+   1 2012-11-06,deer
+   1 2012-11-06,fox
+   1 2012-11-07,rabbit
+   1 2012-11-07,bear
+```
+
+Why does it show "rabbit" multiple times? Did the "uniq" command work? What if we remove the dates and commas from each line and then run "uniq", what would you see? Which of these lines does that? Choose which line would create a table that shows count data for each type of animal in "animals.txt". 
+
+
+1. sort animals.txt | uniq -c
+1. sort -t, -k2,2 animals.txt | uniq -c
+1. cut -d, -f 2 animals.txt | uniq -c
+1. cut -d, -f 2 animals.txt | sort | uniq -c
+1. cut -d, -f 2 animals.txt | sort | uniq -c | wc -l
+
 ### Nelle's Pipeline: Checking Files
 
 **Exercise: Removing Unneeded Files**
+
+Which command removes only ".txt" files and not ".dat"?
+
+1. rm ?.txt
+1. rm *.txt
+1. rm * .txt
+1. rm *.*
 
 ### Key Points
 * wc counts lines, words, and characters in its inputs.
