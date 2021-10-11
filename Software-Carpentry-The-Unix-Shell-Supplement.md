@@ -237,6 +237,8 @@ Sorting output
 
 ## 4. Pipes and Filters
 
+(original content from https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
+
 **Questions**
 * How can I combine existing commands to do new things?
 
@@ -695,8 +697,6 @@ Why does it show "rabbit" multiple times? Did the "uniq" command work? What if w
 
 ### Nelle's Pipeline: Checking Files
 
-(copied from https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
-
 Nelle has run her samples through the assay machines and created 17 files in the north-pacific-gyre/2012-07-03 directory described earlier. As a quick check, starting from her home directory, Nelle types:
 
 ```
@@ -754,6 +754,9 @@ $ ls *Z.txt
 ```
 NENE01971Z.txt    NENE02040Z.txt
 ```
+
+Sure enough, when she checks the log on her laptop, there’s no depth recorded for either of those samples. Since it’s too late to get the information any other way, she must exclude those two files from her analysis. She could delete them using rm, but there are actually some analyses she might do later where depth doesn’t matter, so instead, she’ll have to be careful later on to select files using the wildcard expressions NENE*A.txt NENE*B.txt.
+
 **Exercise: Removing Unneeded Files**
 
 Which command removes only ".txt" files and not ".dat"?
