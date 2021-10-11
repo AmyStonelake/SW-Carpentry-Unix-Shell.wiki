@@ -594,10 +594,12 @@ Output is:
 
 Which of these commands will help us find the 3 files with the least number of lines?
 
+```
 $ wc -l * > sort -n > head -n 3
 $ wc -l * | sort -n | head -n 1-3
 $ wc -l * | head -n 3 | sort -n
 $ wc -l * | sort -n | head -n 3
+```
 
 Let's try it in the "shell-lesson-data/molecules" directory.
 
