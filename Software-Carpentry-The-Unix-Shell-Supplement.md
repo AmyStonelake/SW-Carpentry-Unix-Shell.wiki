@@ -371,9 +371,10 @@ $ cat lengths.txt
 What do you see?
 
 ```
-cat cubane.pdb ethane.pdb
+$ cat cubane.pdb ethane.pdb > molecule_lengths.txt
+$ wc molecule_lengths.txt
 ```
-What do you see?
+What do you get?
 
 With the "head" command, you can look at the first 10 lines of a file (by default) or however many lines you'd like to with the "-n" option.
 
@@ -407,7 +408,7 @@ $ tail -n 5 animals.txt
 
 **More or less? Using the "less" command.**
 
-A more versatile command, especially for looking at very large files, is "less", which opens a file for reading and allows us to scroll through it a pageful at a time. Pressing the spacebar moves you forward one page, and pressing "b" moves you back a page. The "less" command replaces an older command, "more" which functions similarly to "less" but does not have all it's functionality.
+A more versatile command, especially for looking at very large files, is "less", which opens a file for reading and allows us to scroll through it a pageful at a time. Pressing the spacebar moves you forward one page, and pressing "b" moves you back a page. The "less" command replaces an older command, "more" which functions similarly to "less" but does not have all its' functionality.
 
 **Remember! To get out of the "less" command and get back to your command line you need to press "q"!**
 
@@ -449,13 +450,15 @@ Why doesn't this appear to be sorted properly?
 6
 ```
 
+The "sort" command sorts lines alphabetically, if it is used without any flags. To sort numerically, add the "-n" option. 
+
 What is the difference between a __lexical__ and __numerical__ sort?
 
-**Alphanumeric:** consists of letters and numerals. 
+**Alphanumeric characters:** consists of letters and numerals. 
 
-**Numeric:** numerals only.
+**Numeric characters:** numerals only.
 
-**Lexical sort** sorts on the first digit, then the second digit (not the numerical value).
+**Lexical sort** numbers are sorted based on first digit and before letters. Uppercase letters sort before lowercase. 
 
 **Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order, smallest to largest.
 
