@@ -660,7 +660,6 @@ cut - cut our selected protions of each line of a file
              delimiter character (see the -d option.)  Output fields are sepa-
              rated by a single occurrence of the field delimiter character.
 ```
-```
 **Exercise: Which Pipe?**
 
 ### Nelle's Pipeline: Checking Files
