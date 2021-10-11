@@ -264,7 +264,7 @@ Let's see what's here.
 $ ls
 ```
 
-See something like this:
+You should see this.
 
 ```
 creatures   molecules   notes.txt   pizza.cfg   writing
@@ -300,7 +300,7 @@ Output is:
 20  156  1158  cubane.pdb
 ```
 
-So there are 20 lines, 156 words, and 1158 characters in the "cubane.pdb". 
+So there are 20 lines, 156 words, and 1158 characters in the "cubane.pdb" file. 
 
 What if we run the "wc" command using a wildcard "*" (which matches zero or more characters)? 
 
@@ -359,18 +359,22 @@ Instead of printing to the screen, we'd like to capture the output of the "wc" c
 ```
 $ wc -l *.pdb > lengths.txt
 ```
+__Programmers think they're funny.___
 
 To see the contents of the "lengths.txt" file we just created, there are several commands you can use.
 
-The "cat" or concatenate command is used to print the contents of one file after another. It will also work to show us the contents of one file.
+**Meet cat, head and tail.** The "cat" (concatenate) command, can be used to look at the contents of a file or concatenate the output of several files.
 
 ```
 $ cat lengths.txt
 ```
+What do you see?
 
-__Programmers think they're funny.___ 
+```
+cat cubane.pdb ethane.pdb
+```
+What do you see?
 
-Meet cat, head and tail. You've already met "cat", which can be used to look at the contents of a file.
 With the "head" command, you can look at the first 10 lines of a file (by default) or however many lines you'd like to with the "-n" option.
 
 ```
@@ -401,7 +405,9 @@ and
 $ tail -n 5 animals.txt
 ```
 
-A more versatile command, especially for looking at very large files, is "less", which opens a file for reading and allows us to scroll through it a pageful at a time. Pressing the spacebar moves you forward one page, and pressing "b" moves you back a page.
+**More or less? Using the "less" command.**
+
+A more versatile command, especially for looking at very large files, is "less", which opens a file for reading and allows us to scroll through it a pageful at a time. Pressing the spacebar moves you forward one page, and pressing "b" moves you back a page. The "less" command replaces an older command, "more" which functions similarly to "less" but does not have all it's functionality.
 
 **Remember! To get out of the "less" command and get back to your command line you need to press "q"!**
 
@@ -443,6 +449,16 @@ Why doesn't this appear to be sorted properly?
 6
 ```
 
+What is the difference between a __lexical__ and __numerical__ sort?
+
+**Alphanumeric:** consists of letters and numerals. 
+
+**Numeric:** numerals only.
+
+**Lexical sort** sorts on the first digit, then the second digit (not the numerical value).
+
+**Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order, smallest to largest.
+
 **Exercise: What does "sort -n" do?**
 
 ```
@@ -461,17 +477,9 @@ Output is:
 
 This output looks more like what we were expecting.
 
-__What effect does "-n" have on the "sort" command?__
+__What effect does "-n" have on the "sort" command?__ 
 
-**Alphanumeric:** consists of letters and numerals. 
-
-**Numeric:** numerals only.
-
-**Lexical sort** sorts on the first digit, then the second digit (not the numerical value).
-
-**Numerical sort** is only used for numbers. The numerical value of the entire number is computed and then sorted in ascending order, smallest to largest. 
-
-At some point everyone makes this mistake.
+**At some point everyone makes this mistake.**
 
 ```
 $ sort -n lengths.txt > lengths.txt
@@ -549,7 +557,108 @@ What will be the output of this command? Remember the contents of "lengths.txt".
 
 ### Combining multiple commands
 
+Pipe "|" commands can be chained together to form pipelines, which produces output of all the commands together.
+
+For example,
+
+```
+$ wc -l *.pdb | sort -n
+```
+
+Output
+```
+ 9 methane.pdb
+  12 ethane.pdb
+  15 propane.pdb
+  20 cubane.pdb
+  21 pentane.pdb
+  30 octane.pdb
+ 107 total
+```
+
+Now add another pipe.
+
+```
+$ wc -l *.pdb | sort -n | head -n 1
+```
+
+Output is:
+```
+9  methane.pdb
+```
+
+**Exercise: Piping Commands Together**
+
+Which of these commands will help us find the 3 files with the least number of lines?
+
+$ wc -l * > sort -n > head -n 3
+$ wc -l * | sort -n | head -n 1-3
+$ wc -l * | head -n 3 | sort -n
+$ wc -l * | sort -n | head -n 3
+
+Let's try it in the "shell-lesson-data/molecules" directory.
+
 ### Tools designed to work together
+
+Unix ability to create pipelines of commands working together is the foundation of its' success. 
+
+**Exercise: Pipe Reading Comprehension**
+
+What is the output of this command line? Remember you need to be in the "Desktop/shell-lesson-data/data" directory to look at "animals.txt" file. How can you determine what the function of the "-r" flag is on the sort command? What is this command doing? (Remember to hit "q" to get out of "man")
+```
+$ cat animals.txt | head -n 5 | tail -n 3 | sort -r > final.txt
+```
+
+Let's give it a try in the "shell-lesson-data" directory to see if we are correct.
+
+```
+$ less final.txt
+```
+
+shows this output. Does this look correct? Remember that the sort was performed in reverse order with the flag "-r".
+
+```
+2012-11-06,rabbit
+2012-11-06,deer
+2012-11-05,raccoon
+```
+
+If you didn't want to create an output file and see the results on the command line, you could skip the last part "> final.txt".
+
+**Exercise: Pipe Construction**
+
+What output does this command create? What does the "cut" command with these options do? How could you find out?
+
+```
+$ cut -d , -f 2 animals.txt
+```
+
+Produces this output:
+
+```
+deer
+rabbit
+raccoon
+rabbit
+deer
+fox
+rabbit
+bear
+```
+
+```
+$ man cut
+```
+Output:
+```
+cut - cut our selected protions of each line of a file
+-d Use delim as the field delimiter character instead of the tab character
+-f The list specifies fields, separated in the input by the field
+             delimiter character (see the -d option.)  Output fields are sepa-
+             rated by a single occurrence of the field delimiter character.
+```
+```
+**Excercise":** Which Pipe?
 
 ### Nelle's Pipeline: Checking Files
 
