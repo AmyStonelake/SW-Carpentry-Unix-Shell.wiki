@@ -512,7 +512,7 @@ Ok, so what happens when we use the "append" command? Let's type each command tw
 
 ```
 $ echo hello > testfile01.txt
-$ echo hello > teskfile01.txt
+$ echo hello > testfile01.txt
 ```
 
 and 
