@@ -668,7 +668,7 @@ cut - cut our selected protions of each line of a file
 
 **Exercise: Removing Unneeded Files**
 
-**Key Points**
+### Key Points
 * wc counts lines, words, and characters in its inputs.
 * cat displays the contents of its inputs.
 * sort sorts its inputs.
