@@ -661,9 +661,11 @@ cut - cut our selected protions of each line of a file
              rated by a single occurrence of the field delimiter character.
 ```
 ```
-**Excercise":** Which Pipe?
+**Exercise: Which Pipe?**
 
 ### Nelle's Pipeline: Checking Files
+
+**Exercise: Removing Unneeded Files**
 
 **Key Points**
 * wc counts lines, words, and characters in its inputs.
