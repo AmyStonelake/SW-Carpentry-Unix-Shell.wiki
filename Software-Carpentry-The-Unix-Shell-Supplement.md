@@ -592,15 +592,19 @@ Output is:
 9  methane.pdb
 ```
 
+This is the same output we got by sorting "lengths.txt" file and choosing "head -n 1". 
+
+**Lesson: In Unix there is always more than one way to do things.**
+
 **Exercise: Piping Commands Together**
 
 Which of these commands will help us find the 3 files with the least number of lines?
 
 ```
-1. *  wc -l * > sort -n > head -n 3
-1. *  wc -l * | sort -n | head -n 1-3
-1. *  wc -l * | head -n 3 | sort -n
-1. *  wc -l * | sort -n | head -n 3
+1. wc -l * > sort -n > head -n 3
+1. wc -l * | sort -n | head -n 1-3
+1. wc -l * | head -n 3 | sort -n
+1. wc -l * | sort -n | head -n 3
 ```
 
 Let's try it in the "shell-lesson-data/molecules" directory.
