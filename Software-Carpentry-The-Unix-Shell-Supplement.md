@@ -670,7 +670,7 @@ cut - cut out selected portions of each line of a file
 ```
 **Exercise: Which Pipe?**
 
-The "uniq" command is used to edit our repeat lines in a file. With the "-c" option, it also gives a count of the number of times a line occurs. 
+The "uniq" command is used to edit out repeat lines in a file. With the "-c" option, it also gives a count of the number of times a line occurs. 
 
 Usage:
 ```
