@@ -662,7 +662,7 @@ $ man cut
 ```
 Output:
 ```
-cut - cut our selected protions of each line of a file
+cut - cut out selected portions of each line of a file
 -d Use delim as the field delimiter character instead of the tab character
 -f The list specifies fields, separated in the input by the field
              delimiter character (see the -d option.)  Output fields are sepa-
